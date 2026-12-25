@@ -1,0 +1,7 @@
+* text=auto
+# Keep the exact GSX CRLF file, including the final section separator.
+*.ini -text whitespace=cr-at-eol,-blank-at-eof
+*.md text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.json text eol=lf

@@ -1,0 +1,16 @@
+{
+  "icao": "TTPP",
+  "airport": "Piarco International Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "ttpp-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "listing_id": null,
+  "groups": [
+    {"type": 10, "span_m": 65, "gates": [6, 12]},
+    {"type": 9, "span_m": 52, "gates": [4, 14]},
+    {"type": 9, "span_m": 51, "gates": [7, 8, 10, 11, 15]},
+    {"type": 9, "span_m": 42, "gates": [2, 3, 5, 9, 13]}
+  ]
+}

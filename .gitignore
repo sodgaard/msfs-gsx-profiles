@@ -1,0 +1,9 @@
+/dist/
+/evidence/
+__pycache__/
+*.zip
+*.log
+*.tmp
+.env*
+Thumbs.db
+Desktop.ini
