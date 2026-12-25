@@ -6,7 +6,8 @@
   "version": "1.0.0",
   "file": "ttpp-stock-msfs2024.ini",
   "category": "GSX Pro Profiles",
-  "listing_id": null,
+  "listing_id": 123127,
+  "listing_url": "https://flightsim.to/addon/123127/ttpp-piarco-international-airport-gsx-profile-for-stock-msfs-2024",
   "groups": [
     {"type": 10, "span_m": 65, "gates": [6, 12]},
     {"type": 9, "span_m": 52, "gates": [4, 14]},

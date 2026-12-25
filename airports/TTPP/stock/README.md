@@ -14,7 +14,6 @@ The GSX limits approximate aircraft groups in the [north apron capacity table](h
 
 ## Release checks
 
-- Compare the extracted INI byte for byte with the profile selected for testing.
-- At stock TTPP, check the GSX airport editor for Gate 6 or 12 showing Heavy and 65 m, then a Medium gate such as Gate 2 at 42 m. Record actual results separately.
-- Verify that GSX selected this profile, with no competing TTPP layout. Check for any unrelated position or service changes.
-- Keep screenshots and the scan report outside the release ZIP. Use the [listing draft](listing.md) when publishing to the GSX Pro Profiles category for MSFS 2024.
+GSX Pro 4.1.3 loaded this profile at stock TTPP and offered services to a Headwind A330-900neo at Gate 6. The GSX editor showed Gate 6 as Heavy (65 m) and Gate 4 as Medium (52 m). The other 12 gates were checked in the file only. The MSFS World Map still shows Small because the profile changes only GSX.
+
+The INI in the submitted ZIP matched the tested copy byte for byte. See [Flightsim.to submission 123127](https://flightsim.to/addon/123127/ttpp-piarco-international-airport-gsx-profile-for-stock-msfs-2024) and the [listing text](listing.md).

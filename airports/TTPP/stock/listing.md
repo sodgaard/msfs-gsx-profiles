@@ -1,8 +1,14 @@
 # TTPP Piarco International Airport – GSX Profile for Stock MSFS 2024
 
-At the stock Piarco International Airport (POS) in Trinidad and Tobago, all 14 north terminal gates are classified as Small. This GSX Pro profile gives each gate a wingspan limit while keeping the original parking positions and headings.
+## AI disclosure
 
-**Flying an A330-900?** Try gate 6 or 12. The numbers below are the ones you select in the simulator.
+AI helped match stock gates to published stand capacities, estimate wingspan limits, generate the GSX INI and write the instructions. Gate IDs and positions came from MSFS 2024 via SimConnect.
+
+## Description
+
+At the stock Piarco International Airport (TTPP/POS) in Trinidad and Tobago, all 14 north terminal gates are classified as Small. This GSX Pro profile assigns each gate a size and wingspan limit while keeping the original parking positions and headings.
+
+**Flying an A330-900?** Try gate 6 or 12. Use the gate numbers shown in MSFS 2024.
 
 - Heavy, 65 m — gates 6 and 12
 - Medium, 52 m — gates 4 and 14
@@ -10,7 +16,7 @@ At the stock Piarco International Airport (POS) in Trinidad and Tobago, all 14 n
 - Medium, 42 m — gates 2, 3, 5, 9 and 13
 
 ## Requirements
-Microsoft Flight Simulator 2024, the stock TTPP airport and GSX Pro. This profile is specific to the default layout. It is incompatible with the Final Approach edition.
+GSX Pro and the stock TTPP airport in MSFS 2024. The Final Approach scenery has a different layout and is incompatible with this profile.
 
 **Installation**
 
