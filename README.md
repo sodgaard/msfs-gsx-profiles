@@ -10,15 +10,15 @@ Each airport has its own folder, version and release ZIP. Choose the variant mat
 
 GSX Pro 4.1.3 loaded all seven profiles on MSFS 2024 build 1.9.37.0. We checked 18 positions in the editor and inspected the apron and service menu at one stand per airport. Each stand guide describes the sample, limitations and installation steps. The wingspan limits are estimates for simulation. Check adjacent traffic before moving.
 
-| ICAO | Stock airport | Changed positions | Parked test |
-|---|---|---:|---|
-| [CYDF](airports/CYDF/stock/) | Deer Lake | 5 | Gate 2, open ramp |
-| [CYHZ](airports/CYHZ/stock/) | Halifax Stanfield | 11 | Gate 28, 65 m |
-| [CYJT](airports/CYJT/stock/) | Stephenville | 2 | Parking 48, experimental 29 m |
-| [CYQX](airports/CYQX/stock/) | Gander | 11 | Parking 24, open ramp, 65 m |
-| [CYYT](airports/CYYT/stock/) | St. John's | 7 | Gate 1, 65 m |
-| [CYYZ](airports/CYYZ/stock/) | Toronto Pearson | 51 | Gate 177, 65 m |
-| [EKBI](airports/EKBI/stock/) | Billund | 20 | Gate 31, 36 m |
+| ICAO | Stock airport | Changed positions | Parked test | Download |
+|---|---|---:|---|---|
+| [CYDF](airports/CYDF/stock/) | Deer Lake | 5 | Gate 2, open ramp | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/CYDF/stock/v1.0.0/CYDF-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [CYHZ](airports/CYHZ/stock/) | Halifax Stanfield | 11 | Gate 28, 65 m | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/CYHZ/stock/v1.0.0/CYHZ-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [CYJT](airports/CYJT/stock/) | Stephenville | 2 | Parking 48, experimental 29 m | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/CYJT/stock/v1.0.0/CYJT-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [CYQX](airports/CYQX/stock/) | Gander | 11 | Parking 24, open ramp, 65 m | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/CYQX/stock/v1.0.0/CYQX-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [CYYT](airports/CYYT/stock/) | St. John's | 7 | Gate 1, 65 m | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/CYYT/stock/v1.0.0/CYYT-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [CYYZ](airports/CYYZ/stock/) | Toronto Pearson | 51 | Gate 177, 65 m | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/CYYZ/stock/v1.0.0/CYYZ-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [EKBI](airports/EKBI/stock/) | Billund | 20 | Gate 31, 36 m | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/EKBI/stock/v1.0.0/EKBI-stock-MSFS2024-GSX-v1.0.0.zip) |
 
 ## Installation
 
