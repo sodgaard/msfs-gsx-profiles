@@ -1,0 +1,24 @@
+{
+  "icao": "CYDF",
+  "airport": "Deer Lake",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "0.1.0",
+  "file": "cydf-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "draft",
+  "parking_records": 16,
+  "groups": [
+    {
+      "type": 4,
+      "span_m": 36,
+      "stands": [
+        "gate 1",
+        "gate 2",
+        "gate 4",
+        "gate 5",
+        "gate 6"
+      ]
+    }
+  ]
+}

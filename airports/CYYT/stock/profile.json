@@ -1,0 +1,32 @@
+{
+  "icao": "CYYT",
+  "airport": "St. John's International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "0.1.0",
+  "file": "cyyt-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "draft",
+  "parking_records": 50,
+  "groups": [
+    {
+      "type": 10,
+      "span_m": 65,
+      "stands": [
+        "gate 1"
+      ]
+    },
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate 2",
+        "gate 3",
+        "gate 6",
+        "gate 9",
+        "gate 10",
+        "gate 11"
+      ]
+    }
+  ]
+}

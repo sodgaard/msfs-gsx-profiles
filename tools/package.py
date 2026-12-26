@@ -41,10 +41,19 @@ def package(path):
     check(not ini.defaults() and icao in ini["general"]["scenario"], "Unexpected INI header")
     expected = {"general"}
     for group in meta["groups"]:
-        check(group["type"] in (8, 9, 10) and 0 < group["span_m"] <= 100, "Invalid GSX gate settings")
-        for number in group["gates"]:
-            key = f"gate {number}"
-            check(type(number) is int and number >= 0 and key not in expected, f"Bad gate {key}")
+        check(group["type"] in (2, 3, 4, 8, 9, 10) and 0 < group["span_m"] <= 100, "Invalid GSX stand settings")
+        # Keep the original numbered-gate schema. Named gates and walk-in
+        # positions must use the exact GSX section, including any suffix.
+        check(("gates" in group) != ("stands" in group), "Choose one stand format")
+        if "gates" in group:
+            check(all(type(n) is int and n >= 0 for n in group["gates"]), "Bad gate number")
+            keys = [f"gate {n}" for n in group["gates"]]
+        else:
+            keys = group["stands"]
+        check(isinstance(keys, list) and keys, "Missing stands")
+        for key in keys:
+            check(re.fullmatch(r"(?:gate(?: [a-z])?|(?:(?:n|ne|e|se|s|sw|w|nw) )?parking) (?:0|[1-9][0-9]*)[a-z]?", key)
+                  and key not in expected, f"Bad or repeated stand {key}")
             expected.add(key)
             gate = ini[key]
             check(set(gate) == {"type", "maxwingspan", "usercustomized"}, f"Extra or missing fields on {key}")
@@ -71,7 +80,7 @@ def package(path):
         with target.open("xb") as out:
             out.write(result)
     check(target.read_bytes() == result, "Saved file differs")
-    print(target.name, len(expected)-1, "gates", len(result), "bytes", hashlib.sha256(result).hexdigest())
+    print(target.name, len(expected)-1, "stands", len(result), "bytes", hashlib.sha256(result).hexdigest())
 
 
 if __name__ == "__main__":

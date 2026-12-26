@@ -1,0 +1,48 @@
+{
+  "icao": "CYHZ",
+  "airport": "Halifax Stanfield International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "0.1.0",
+  "file": "cyhz-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "draft",
+  "parking_records": 68,
+  "groups": [
+    {
+      "type": 10,
+      "span_m": 65,
+      "stands": [
+        "gate 28"
+      ]
+    },
+    {
+      "type": 9,
+      "span_m": 48,
+      "stands": [
+        "gate 22",
+        "gate 23"
+      ]
+    },
+    {
+      "type": 9,
+      "span_m": 42,
+      "stands": [
+        "gate 15"
+      ]
+    },
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate 9",
+        "gate 14",
+        "gate 16",
+        "gate 18",
+        "gate 20",
+        "gate 24",
+        "gate 26"
+      ]
+    }
+  ]
+}

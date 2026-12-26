@@ -1,0 +1,36 @@
+{
+  "icao": "CYQX",
+  "airport": "Gander International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "0.1.0",
+  "file": "cyqx-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "draft",
+  "parking_records": 31,
+  "groups": [
+    {
+      "type": 4,
+      "span_m": 65,
+      "stands": [
+        "parking 24"
+      ]
+    },
+    {
+      "type": 4,
+      "span_m": 42,
+      "stands": [
+        "parking 14",
+        "parking 15",
+        "parking 16",
+        "parking 17",
+        "parking 18",
+        "parking 19",
+        "parking 20",
+        "parking 21",
+        "parking 22",
+        "parking 23"
+      ]
+    }
+  ]
+}

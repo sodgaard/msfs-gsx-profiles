@@ -1,0 +1,23 @@
+CYDF Deer Lake | Stock MSFS 2024 | GSX Pro | v0.1.0
+
+LOCAL DRAFT - checked against MSFS 2024 parking data, untested in GSX.
+For simulation only. Use only with the matching stock layout.
+
+STAND GUIDE
+Choose Gate 2 or 4 for the first check. The five Gate IDs are open-air ramp
+positions. Gate 3 is absent. Check the helicopter positions near Gate 1. No
+widebody stand or jetway is added.
+
+Ramp large / 36 m   Gate 1, Gate 2, Gate 4, Gate 5, Gate 6
+
+Only GSX type and maximum wingspan change. Positions, headings, jetways,
+pushbacks and traffic remain as supplied by the simulator. The World Map
+can still show Small. Limits are estimates. Check wing, tail, building
+and vehicle clearance. GSX does not block adjacent stands automatically.
+
+INSTALL AND REMOVE
+Close MSFS and Couatl. Back up any existing profile and scripts for CYDF
+outside the GSX folder. Copy only cydf-stock-msfs2024.ini
+to %APPDATA%\Virtuali\GSX\MSFS and restart. Use one profile per airport.
+To revert, close both programs, remove this INI and restore your backup.
+No online handler is required.

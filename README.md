@@ -6,6 +6,20 @@ Each airport has its own folder, version and release ZIP. Choose the variant mat
 |---|---|---|---|---|
 | [TTPP](airports/TTPP/stock/) | Piarco International, Trinidad and Tobago | Stock MSFS 2024 | 1.0.0 | North terminal gates 2–15 |
 
+## Local drafts
+
+The following profiles have passed static checks against MSFS 2024 build 1.9.37.0 parking data. GSX loading, physical fit and ground services remain untested. Each folder includes the stand guide and a draft listing. Only the INI and installation instructions go into the ZIP.
+
+| ICAO | Stock airport | Changed positions | First stand to check |
+|---|---|---:|---|
+| [CYDF](airports/CYDF/stock/) | Deer Lake | 5 | Gate 2, open ramp |
+| [CYHZ](airports/CYHZ/stock/) | Halifax Stanfield | 11 | Gate 28, 65 m |
+| [CYJT](airports/CYJT/stock/) | Stephenville | 2 | Parking 48, experimental 29 m |
+| [CYQX](airports/CYQX/stock/) | Gander | 11 | Parking 24, open ramp, 65 m |
+| [CYYT](airports/CYYT/stock/) | St. John's | 7 | Gate 1, 65 m |
+| [CYYZ](airports/CYYZ/stock/) | Toronto Pearson | 51 | Gate 177, 65 m |
+| [EKBI](airports/EKBI/stock/) | Billund | 20 | Gate 31, 36 m |
+
 ## Installation
 
 Close MSFS and Couatl. Back up any existing profile for the same airport outside the GSX folder. Copy the selected INI to `%APPDATA%\Virtuali\GSX\MSFS` and restart normally. To undo, remove only that file and restore your previous profile.

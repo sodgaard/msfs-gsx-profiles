@@ -1,0 +1,21 @@
+{
+  "icao": "CYJT",
+  "airport": "Stephenville",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "0.1.0",
+  "file": "cyjt-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "draft",
+  "parking_records": 10,
+  "groups": [
+    {
+      "type": 3,
+      "span_m": 29,
+      "stands": [
+        "parking 48",
+        "parking 49"
+      ]
+    }
+  ]
+}

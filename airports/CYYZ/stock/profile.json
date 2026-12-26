@@ -1,0 +1,88 @@
+{
+  "icao": "CYYZ",
+  "airport": "Toronto Pearson International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "0.1.0",
+  "file": "cyyz-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "draft",
+  "parking_records": 176,
+  "groups": [
+    {
+      "type": 10,
+      "span_m": 65,
+      "stands": [
+        "gate 173",
+        "gate 174",
+        "gate 175",
+        "gate 176",
+        "gate 177",
+        "gate 31c",
+        "gate 35c",
+        "gate 36c",
+        "gate 522",
+        "gate 523"
+      ]
+    },
+    {
+      "type": 9,
+      "span_m": 52,
+      "stands": [
+        "gate 124a",
+        "gate 137a",
+        "gate 139a",
+        "gate 140a",
+        "gate 167a",
+        "gate 169",
+        "gate 170",
+        "gate 171",
+        "gate 172",
+        "gate 178",
+        "gate 179",
+        "gate 180",
+        "gate 181",
+        "gate 32c",
+        "gate 34c",
+        "gate 529"
+      ]
+    },
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate 12b",
+        "gate 13b",
+        "gate 14b",
+        "gate 19b",
+        "gate 20b",
+        "gate 24c",
+        "gate 25c",
+        "gate 26c",
+        "gate 27c",
+        "gate 29c",
+        "gate 37c",
+        "gate 120a",
+        "gate 122a",
+        "gate 126a",
+        "gate 131a",
+        "gate 133a",
+        "gate 138a",
+        "gate 142a",
+        "gate 191",
+        "gate 524",
+        "gate 525",
+        "gate 526"
+      ]
+    },
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate b 9b",
+        "gate b 10a",
+        "gate b 10b"
+      ]
+    }
+  ]
+}
