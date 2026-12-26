@@ -1,6 +1,6 @@
 # CYYZ · Toronto Pearson International
 
-**Stock MSFS 2024 · GSX Pro · v0.1.0 · Local draft**
+**Stock MSFS 2024 · GSX Pro · v1.0.0**
 
 Start with Gate 177 for an A330-900. Keep 176 and 178 clear. The 65 m settings are alternatives, especially 173 through 177 and 522/523. Avoid adjacent widebodies. Gate 30C already has a 36 m radius and is left unchanged. Match each prefix and suffix exactly.
 
@@ -60,7 +60,11 @@ Selected terminal positions only. The stock layout mixes suffixes and prefixes. 
 | Gate B 10A | Gate medium | 36 m | Gate B 10B | 47.5 m |
 | Gate B 10B | Gate medium | 36 m | Gate B 10A | 47.5 m |
 
-Two matching reads of MSFS 2024 build 1.9.37.0 returned 176 parking records including service positions. This INI changes 51 aircraft positions. Distances are between reference points. They do not establish wingtip or building clearance. No visual or GSX service test has been performed.
+Two matching reads of MSFS 2024 build 1.9.37.0 returned 176 parking records including service positions. This INI changes 51 aircraft positions. Distances are between reference points. They do not establish wingtip or building clearance.
+
+## Simulator checks · 26 December 2026
+
+GSX Pro 4.1.3 loaded this profile in MSFS 2024 build 1.9.37.0. The editor confirmed Gate 177 (Gate Heavy, 65 m), Gate 171 (Gate Medium, 52 m), Gate 122A (Gate Medium, 36 m) and Gate B 9B (Gate Medium, 36 m). We checked the apron and service menu with a parked Headwind A330-900neo at Gate 177. Couatl logged a JETWAY_DATA warning on return to the menu. Jetway reach and operation remain unverified. We did not run services, test docking or measure clearance with adjacent traffic.
 
 [Installation and removal](README.txt) · [Profile](cyyz-stock-msfs2024.ini)
 

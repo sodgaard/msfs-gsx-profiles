@@ -1,6 +1,6 @@
 # EKBI · Billund
 
-**Stock MSFS 2024 · GSX Pro · v0.1.0 · Local draft**
+**Stock MSFS 2024 · GSX Pro · v1.0.0**
 
 The north terminal gates and two remote rows use a 36 m narrowbody limit. Use Gate 31 for a first check. The real widebody centerlines 27, 36 and 39 have no separate stock gate IDs. No nearby gate has been relabeled for an A330. The south apron is unchanged.
 
@@ -29,7 +29,11 @@ Compared the north apron positions with the Naviair stand coordinates. Remote pa
 | Parking 93 | Ramp large | 36 m | Parking 92 | 41.8 m |
 | Parking 94 | Ramp large | 36 m | Parking 69 | 41.8 m |
 
-Two matching reads of MSFS 2024 build 1.9.37.0 returned 50 parking records including service positions. This INI changes 20 aircraft positions. Distances are between reference points. They do not establish wingtip or building clearance. No visual or GSX service test has been performed.
+Two matching reads of MSFS 2024 build 1.9.37.0 returned 50 parking records including service positions. This INI changes 20 aircraft positions. Distances are between reference points. They do not establish wingtip or building clearance.
+
+## Simulator checks · 26 December 2026
+
+GSX Pro 4.1.3 loaded this profile in MSFS 2024 build 1.9.37.0. The editor confirmed Gate 31 (Gate Medium, 36 m) and Parking 65 (Ramp GA Large, 36 m). We checked the apron and service menu with a parked Citation CJ4 at Gate 31. Gate 31 has a jetway and Parking 65 is a remote stand. Neither is sized for an A330. We did not run services, test docking or measure clearance with adjacent traffic.
 
 [Installation and removal](README.txt) · [Profile](ekbi-stock-msfs2024.ini)
 

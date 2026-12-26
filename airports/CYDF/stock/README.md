@@ -1,6 +1,6 @@
 # CYDF · Deer Lake
 
-**Stock MSFS 2024 · GSX Pro · v0.1.0 · Local draft**
+**Stock MSFS 2024 · GSX Pro · v1.0.0**
 
 Choose Gate 2 or 4 for the first check. The five Gate IDs are open-air ramp positions. Gate 3 is absent. Check the helicopter positions near Gate 1. No widebody stand or jetway is added.
 
@@ -14,7 +14,11 @@ Use only with the 16-record default layout, excluding SimAddons. The five passen
 | Gate 5 | Ramp large | 36 m | Gate 6 | 47.4 m |
 | Gate 6 | Ramp large | 36 m | Gate 5 | 47.4 m |
 
-Two matching reads of MSFS 2024 build 1.9.37.0 returned 16 parking records including service positions. This INI changes 5 aircraft positions. Distances are between reference points. They do not establish wingtip or building clearance. No visual or GSX service test has been performed.
+Two matching reads of MSFS 2024 build 1.9.37.0 returned 16 parking records including service positions. This INI changes 5 aircraft positions. Distances are between reference points. They do not establish wingtip or building clearance.
+
+## Simulator checks · 26 December 2026
+
+GSX Pro 4.1.3 loaded this profile in MSFS 2024 build 1.9.37.0. The editor confirmed Gate 2 (Ramp GA Large, 36 m) and Gate 4 (Ramp GA Large, 36 m). We checked the apron and service menu with a parked Citation CJ4 at Gate 2. The parked aircraft was clear of terminal equipment. These gates use ramp service. We did not run services, test docking or measure clearance with adjacent traffic.
 
 [Installation and removal](README.txt) · [Profile](cydf-stock-msfs2024.ini)
 

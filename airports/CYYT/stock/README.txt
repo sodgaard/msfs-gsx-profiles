@@ -1,6 +1,12 @@
-CYYT St. John's International | Stock MSFS 2024 | GSX Pro | v0.1.0
+CYYT St. John's International | Stock MSFS 2024 | GSX Pro | v1.0.0
 
-LOCAL DRAFT - checked against MSFS 2024 parking data, untested in GSX.
+GSX Pro 4.1.3 loaded this profile in MSFS 2024 build 1.9.37.0. The editor
+confirmed Gate 1 (Gate Heavy, 65 m) and Gate 2 (Gate Medium, 36 m). We
+checked the apron and service menu with a parked Headwind A330-900neo at
+Gate 1. The stock jetway was close to the nose at Gate 1. Check its position
+before docking. We did not run services, test docking or measure clearance
+with adjacent traffic.
+
 For simulation only. Use only with the matching stock layout.
 
 STAND GUIDE

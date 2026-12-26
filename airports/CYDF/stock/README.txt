@@ -1,6 +1,12 @@
-CYDF Deer Lake | Stock MSFS 2024 | GSX Pro | v0.1.0
+CYDF Deer Lake | Stock MSFS 2024 | GSX Pro | v1.0.0
 
-LOCAL DRAFT - checked against MSFS 2024 parking data, untested in GSX.
+GSX Pro 4.1.3 loaded this profile in MSFS 2024 build 1.9.37.0. The editor
+confirmed Gate 2 (Ramp GA Large, 36 m) and Gate 4 (Ramp GA Large, 36 m). We
+checked the apron and service menu with a parked Citation CJ4 at Gate 2. The
+parked aircraft was clear of terminal equipment. These gates use ramp
+service. We did not run services, test docking or measure clearance with
+adjacent traffic.
+
 For simulation only. Use only with the matching stock layout.
 
 STAND GUIDE

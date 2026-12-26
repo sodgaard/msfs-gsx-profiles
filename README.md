@@ -6,11 +6,11 @@ Each airport has its own folder, version and release ZIP. Choose the variant mat
 |---|---|---|---|---|
 | [TTPP](airports/TTPP/stock/) | Piarco International, Trinidad and Tobago | Stock MSFS 2024 | 1.0.0 | North terminal gates 2–15 |
 
-## Local drafts
+## Stock profiles · v1.0.0
 
-The following profiles have passed static checks against MSFS 2024 build 1.9.37.0 parking data. GSX loading, physical fit and ground services remain untested. Each folder includes the stand guide and a draft listing. Only the INI and installation instructions go into the ZIP.
+GSX Pro 4.1.3 loaded all seven profiles on MSFS 2024 build 1.9.37.0. We checked 18 positions in the editor and inspected the apron and service menu at one stand per airport. Each stand guide describes the sample, limitations and installation steps. The wingspan limits are estimates for simulation. Check adjacent traffic before moving.
 
-| ICAO | Stock airport | Changed positions | First stand to check |
+| ICAO | Stock airport | Changed positions | Parked test |
 |---|---|---:|---|
 | [CYDF](airports/CYDF/stock/) | Deer Lake | 5 | Gate 2, open ramp |
 | [CYHZ](airports/CYHZ/stock/) | Halifax Stanfield | 11 | Gate 28, 65 m |

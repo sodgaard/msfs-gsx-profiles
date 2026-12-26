@@ -1,6 +1,13 @@
-CYYZ Toronto Pearson International | Stock MSFS 2024 | GSX Pro | v0.1.0
+CYYZ Toronto Pearson International | Stock MSFS 2024 | GSX Pro | v1.0.0
 
-LOCAL DRAFT - checked against MSFS 2024 parking data, untested in GSX.
+GSX Pro 4.1.3 loaded this profile in MSFS 2024 build 1.9.37.0. The editor
+confirmed Gate 177 (Gate Heavy, 65 m), Gate 171 (Gate Medium, 52 m), Gate
+122A (Gate Medium, 36 m) and Gate B 9B (Gate Medium, 36 m). We checked the
+apron and service menu with a parked Headwind A330-900neo at Gate 177.
+Couatl logged a JETWAY_DATA warning on return to the menu. Jetway reach and
+operation remain unverified. We did not run services, test docking or
+measure clearance with adjacent traffic.
+
 For simulation only. Use only with the matching stock layout.
 
 STAND GUIDE

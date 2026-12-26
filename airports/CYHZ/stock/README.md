@@ -1,6 +1,6 @@
 # CYHZ · Halifax Stanfield International
 
-**Stock MSFS 2024 · GSX Pro · v0.1.0 · Local draft**
+**Stock MSFS 2024 · GSX Pro · v1.0.0**
 
 Gate 28 is the first A330-900 candidate. Check Gate 26 and Parking 1 before use. At 22 and 23 avoid adjacent large aircraft. Only the eleven bridge positions are changed.
 
@@ -20,7 +20,11 @@ Gate 28 is at the end of the pier, 71.6 m from Gate 26. A simulation gate refere
 | Gate 24 | Gate medium | 36 m | Gate 23 | 51.0 m |
 | Gate 26 | Gate medium | 36 m | Gate 24 | 61.3 m |
 
-Two matching reads of MSFS 2024 build 1.9.37.0 returned 68 parking records including service positions. This INI changes 11 aircraft positions. Distances are between reference points. They do not establish wingtip or building clearance. No visual or GSX service test has been performed.
+Two matching reads of MSFS 2024 build 1.9.37.0 returned 68 parking records including service positions. This INI changes 11 aircraft positions. Distances are between reference points. They do not establish wingtip or building clearance.
+
+## Simulator checks · 26 December 2026
+
+GSX Pro 4.1.3 loaded this profile in MSFS 2024 build 1.9.37.0. The editor confirmed Gate 28 (Gate Heavy, 65 m), Gate 22 (Gate Medium, 48 m), Gate 15 (Gate Medium, 42 m) and Gate 14 (Gate Medium, 36 m). We checked the apron and service menu with a parked Headwind A330-900neo at Gate 28. Buildings flank Gate 28. Check both wings before moving. We did not run services, test docking or measure clearance with adjacent traffic.
 
 [Installation and removal](README.txt) · [Profile](cyhz-stock-msfs2024.ini)
 

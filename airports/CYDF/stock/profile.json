@@ -3,10 +3,10 @@
   "airport": "Deer Lake",
   "variant": "stock",
   "simulator": "MSFS 2024",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "file": "cydf-stock-msfs2024.ini",
   "category": "GSX Pro Profiles",
-  "status": "draft",
+  "status": "tested",
   "parking_records": 16,
   "groups": [
     {
