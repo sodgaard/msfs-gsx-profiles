@@ -1,0 +1,34 @@
+{
+  "icao": "MDSD",
+  "airport": "Santo Domingo Las Americas International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "mdsd-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 41,
+  "groups": [
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate l 1",
+        "gate l 2",
+        "gate l 3",
+        "gate l 5",
+        "gate l 6"
+      ]
+    },
+    {
+      "type": 10,
+      "span_m": 65,
+      "stands": [
+        "gate p 11",
+        "gate p 14",
+        "gate p 16",
+        "gate p 18"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "icao": "MMCZ",
+  "airport": "Cozumel International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "mmcz-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 47,
+  "groups": [
+    {
+      "type": 4,
+      "span_m": 36,
+      "stands": [
+        "parking 9"
+      ]
+    }
+  ]
+}

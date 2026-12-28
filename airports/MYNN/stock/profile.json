@@ -1,0 +1,36 @@
+{
+  "icao": "MYNN",
+  "airport": "Nassau Lynden Pindling International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "mynn-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 33,
+  "groups": [
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate 1",
+        "gate 2",
+        "gate 3",
+        "gate 4",
+        "gate 5",
+        "gate 6",
+        "gate 7",
+        "gate 8",
+        "gate 9",
+        "gate 10"
+      ]
+    },
+    {
+      "type": 10,
+      "span_m": 65,
+      "stands": [
+        "gate 0"
+      ]
+    }
+  ]
+}

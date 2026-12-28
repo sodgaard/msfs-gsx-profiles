@@ -1,0 +1,29 @@
+{
+  "icao": "MKJP",
+  "airport": "Kingston Norman Manley International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "mkjp-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 32,
+  "groups": [
+    {
+      "type": 9,
+      "span_m": 52,
+      "stands": [
+        "gate 14",
+        "gate 15",
+        "gate 22"
+      ]
+    },
+    {
+      "type": 10,
+      "span_m": 65,
+      "stands": [
+        "gate 16"
+      ]
+    }
+  ]
+}

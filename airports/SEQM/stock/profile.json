@@ -1,0 +1,21 @@
+{
+  "icao": "SEQM",
+  "airport": "Quito Mariscal Sucre International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "seqm-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 49,
+  "groups": [
+    {
+      "type": 10,
+      "span_m": 65,
+      "stands": [
+        "parking 12",
+        "parking 15"
+      ]
+    }
+  ]
+}

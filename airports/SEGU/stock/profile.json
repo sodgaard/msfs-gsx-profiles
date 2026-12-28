@@ -1,0 +1,33 @@
+{
+  "icao": "SEGU",
+  "airport": "Guayaquil Jose Joaquin de Olmedo International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "segu-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 71,
+  "groups": [
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate 8",
+        "gate 9",
+        "gate 14",
+        "gate 15"
+      ]
+    },
+    {
+      "type": 10,
+      "span_m": 65,
+      "stands": [
+        "gate 10",
+        "gate 11",
+        "gate 12",
+        "gate 13"
+      ]
+    }
+  ]
+}

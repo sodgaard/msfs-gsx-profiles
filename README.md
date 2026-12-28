@@ -20,6 +20,24 @@ GSX Pro 4.1.3 loaded all seven profiles on MSFS 2024 build 1.9.37.0. We checked 
 | [CYYZ](airports/CYYZ/stock/) | Toronto Pearson | 51 | Gate 177, 65 m | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/CYYZ/stock/v1.0.0/CYYZ-stock-MSFS2024-GSX-v1.0.0.zip) |
 | [EKBI](airports/EKBI/stock/) | Billund | 20 | Gate 31, 36 m | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/EKBI/stock/v1.0.0/EKBI-stock-MSFS2024-GSX-v1.0.0.zip) |
 
+## Florida, the Caribbean and Latin America · Stock MSFS 2024 · v1.0.0
+
+These 11 profiles adjust 136 parking positions. We checked 24 stand classes and wingspan limits in the GSX Pro 4.1.3 editor and inspected the parked aircraft and service menu at each airport. The individual guides describe clearances, simulator warnings and the stands to keep free. We did not test service movements or jetway reach.
+
+| ICAO | Stock airport | Changed positions | Parked test | Download |
+|---|---|---:|---|---|
+| [KMIA](airports/KMIA/stock/) | Miami International | 52 | Gate 63, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/KMIA/stock/v1.0.0/KMIA-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [MDSD](airports/MDSD/stock/) | Santo Domingo Las Americas International | 9 | Gate P 11, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/MDSD/stock/v1.0.0/MDSD-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [MHRO](airports/MHRO/stock/) | Roatan Juan Manuel Galvez International | 3 | Parking 2, CJ4 | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/MHRO/stock/v1.0.0/MHRO-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [MKJP](airports/MKJP/stock/) | Kingston Norman Manley International | 4 | Gate 16, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/MKJP/stock/v1.0.0/MKJP-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [MMCZ](airports/MMCZ/stock/) | Cozumel International | 1 | Parking 9, CJ4 | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/MMCZ/stock/v1.0.0/MMCZ-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [MMUN](airports/MMUN/stock/) | Cancun International | 28 | Gate 39, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/MMUN/stock/v1.0.0/MMUN-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [MUHA](airports/MUHA/stock/) | Havana Jose Marti International | 4 | Parking 22, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/MUHA/stock/v1.0.0/MUHA-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [MYNN](airports/MYNN/stock/) | Nassau Lynden Pindling International | 11 | Gate 0, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/MYNN/stock/v1.0.0/MYNN-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [SEGU](airports/SEGU/stock/) | Guayaquil Jose Joaquin de Olmedo International | 8 | Gate 11, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/SEGU/stock/v1.0.0/SEGU-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [SEQM](airports/SEQM/stock/) | Quito Mariscal Sucre International | 2 | Parking 15, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/SEQM/stock/v1.0.0/SEQM-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [SVMI](airports/SVMI/stock/) | Caracas Simon Bolivar International | 14 | Gate 12, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/SVMI/stock/v1.0.0/SVMI-stock-MSFS2024-GSX-v1.0.0.zip) |
+
 ## Installation
 
 Close MSFS and Couatl. Back up any existing profile for the same airport outside the GSX folder. Copy the selected INI to `%APPDATA%\Virtuali\GSX\MSFS` and restart normally. To undo, remove only that file and restore your previous profile.

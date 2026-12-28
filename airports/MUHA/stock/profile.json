@@ -1,0 +1,23 @@
+{
+  "icao": "MUHA",
+  "airport": "Havana Jose Marti International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "muha-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 59,
+  "groups": [
+    {
+      "type": 4,
+      "span_m": 65,
+      "stands": [
+        "parking 22",
+        "parking 23",
+        "parking 39",
+        "parking 40"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "icao": "MMUN",
+  "airport": "Cancun International",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "mmun-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 180,
+  "groups": [
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate 14",
+        "gate 15",
+        "gate 21",
+        "gate 22",
+        "gate 34",
+        "gate 35",
+        "gate 36",
+        "gate 41",
+        "gate 43"
+      ]
+    },
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate w 1",
+        "gate w 4",
+        "gate w 5",
+        "gate w 6",
+        "gate w 7",
+        "gate w 8",
+        "gate w 9",
+        "gate w 10",
+        "gate w 11",
+        "gate w 12"
+      ]
+    },
+    {
+      "type": 9,
+      "span_m": 52,
+      "stands": [
+        "gate 16",
+        "gate 17",
+        "gate 18",
+        "gate 19",
+        "gate 20",
+        "gate 37",
+        "gate 38",
+        "gate 40"
+      ]
+    },
+    {
+      "type": 10,
+      "span_m": 65,
+      "stands": [
+        "gate 39"
+      ]
+    }
+  ]
+}
