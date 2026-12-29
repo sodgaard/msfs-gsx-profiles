@@ -1,0 +1,21 @@
+{
+  "icao": "TAPA",
+  "airport": "V. C. Bird International Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "tapa-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 47,
+  "groups": [
+    {
+      "type": 4,
+      "span_m": 36,
+      "stands": [
+        "parking 5",
+        "parking 7"
+      ]
+    }
+  ]
+}

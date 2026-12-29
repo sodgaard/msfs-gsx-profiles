@@ -1,0 +1,21 @@
+{
+  "icao": "TISX",
+  "airport": "Henry E. Rohlsen Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "tisx-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 10,
+  "groups": [
+    {
+      "type": 4,
+      "span_m": 65,
+      "stands": [
+        "parking 4",
+        "parking 5"
+      ]
+    }
+  ]
+}

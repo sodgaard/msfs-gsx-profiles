@@ -1,0 +1,36 @@
+{
+  "icao": "TNCA",
+  "airport": "Queen Beatrix International Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "tnca-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 41,
+  "groups": [
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate 5"
+      ]
+    },
+    {
+      "type": 10,
+      "span_m": 65,
+      "stands": [
+        "gate 2"
+      ]
+    },
+    {
+      "type": 9,
+      "span_m": 52,
+      "stands": [
+        "gate 3",
+        "gate 4",
+        "gate 8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "icao": "TNCB",
+  "airport": "Flamingo International Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "tncb-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 6,
+  "groups": [
+    {
+      "type": 4,
+      "span_m": 36,
+      "stands": [
+        "parking 3",
+        "parking 4"
+      ]
+    },
+    {
+      "type": 4,
+      "span_m": 52,
+      "stands": [
+        "parking 5",
+        "parking 6"
+      ]
+    }
+  ]
+}

@@ -38,6 +38,21 @@ These 11 profiles adjust 136 parking positions. We checked 24 stand classes and 
 | [SEQM](airports/SEQM/stock/) | Quito Mariscal Sucre International | 2 | Parking 15, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/SEQM/stock/v1.0.0/SEQM-stock-MSFS2024-GSX-v1.0.0.zip) |
 | [SVMI](airports/SVMI/stock/) | Caracas Simon Bolivar International | 14 | Gate 12, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/SVMI/stock/v1.0.0/SVMI-stock-MSFS2024-GSX-v1.0.0.zip) |
 
+## Caribbean stock airports · MSFS 2024 v1.0.0
+
+These profiles change parking classes and wingspan limits. We checked one parked aircraft per airport and sampled each size group in the GSX Pro 4.1.3 editor. See each airport guide for the stands we inspected and any warnings. Movement, jetway reach and simultaneous use of neighbouring stands remain untested.
+
+| ICAO | Stock airport | Changed positions | Parked test | Download |
+|---|---|---:|---|---|
+| [MWCR](airports/MWCR/stock/) | Owen Roberts International Airport | 4 | Parking 8, CJ4 | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/MWCR/stock/v1.0.0/MWCR-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [TAPA](airports/TAPA/stock/) | V. C. Bird International Airport | 2 | Parking 5, CJ4 | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TAPA/stock/v1.0.0/TAPA-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [TFFF](airports/TFFF/stock/) | Martinique Aimé Césaire International Airport | 3 | Gate 2, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TFFF/stock/v1.0.0/TFFF-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [TISX](airports/TISX/stock/) | Henry E. Rohlsen Airport | 2 | Parking 4, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TISX/stock/v1.0.0/TISX-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [TJBQ](airports/TJBQ/stock/) | Rafael Hernández International Airport | 3 | Parking 8, CJ4 | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TJBQ/stock/v1.0.0/TJBQ-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [TJSJ](airports/TJSJ/stock/) | Luis Munoz Marin International Airport | 35 | Parking 98, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TJSJ/stock/v1.0.0/TJSJ-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [TNCA](airports/TNCA/stock/) | Queen Beatrix International Airport | 5 | Gate 2, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TNCA/stock/v1.0.0/TNCA-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [TNCB](airports/TNCB/stock/) | Flamingo International Airport | 4 | Parking 5, CJ4 | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TNCB/stock/v1.0.0/TNCB-stock-MSFS2024-GSX-v1.0.0.zip) |
+
 ## Installation
 
 Close MSFS and Couatl. Back up any existing profile for the same airport outside the GSX folder. Copy the selected INI to `%APPDATA%\Virtuali\GSX\MSFS` and restart normally. To undo, remove only that file and restore your previous profile.

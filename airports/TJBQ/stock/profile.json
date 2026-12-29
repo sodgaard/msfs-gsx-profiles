@@ -1,0 +1,22 @@
+{
+  "icao": "TJBQ",
+  "airport": "Rafael Hernández International Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "tjbq-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 43,
+  "groups": [
+    {
+      "type": 4,
+      "span_m": 36,
+      "stands": [
+        "parking 6",
+        "parking 7",
+        "parking 8"
+      ]
+    }
+  ]
+}

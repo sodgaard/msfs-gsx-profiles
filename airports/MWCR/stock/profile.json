@@ -1,0 +1,23 @@
+{
+  "icao": "MWCR",
+  "airport": "Owen Roberts International Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "mwcr-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 19,
+  "groups": [
+    {
+      "type": 4,
+      "span_m": 36,
+      "stands": [
+        "parking 5",
+        "parking 6",
+        "parking 7",
+        "parking 8"
+      ]
+    }
+  ]
+}

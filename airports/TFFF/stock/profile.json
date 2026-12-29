@@ -1,0 +1,22 @@
+{
+  "icao": "TFFF",
+  "airport": "Martinique Aimé Césaire International Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "tfff-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 25,
+  "groups": [
+    {
+      "type": 10,
+      "span_m": 65,
+      "stands": [
+        "gate 0",
+        "gate 1",
+        "gate 2"
+      ]
+    }
+  ]
+}

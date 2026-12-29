@@ -1,0 +1,60 @@
+{
+  "icao": "TJSJ",
+  "airport": "Luis Munoz Marin International Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "tjsj-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 191,
+  "groups": [
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate c 3",
+        "gate c 7",
+        "gate c 9",
+        "gate c 2",
+        "gate c 4",
+        "gate d 1",
+        "gate d 2",
+        "gate d 3",
+        "gate d 4",
+        "gate d 5",
+        "gate d 6",
+        "gate d 7",
+        "gate d 8",
+        "gate d 9",
+        "gate b 3",
+        "gate b 5",
+        "gate b 7",
+        "gate b 9",
+        "gate b 11",
+        "gate b 10",
+        "gate b 8",
+        "gate b 6",
+        "gate b 4",
+        "gate b 2",
+        "gate a 2",
+        "gate a 3",
+        "gate a 4",
+        "gate a 5",
+        "gate a 6",
+        "gate a 7",
+        "gate a 8"
+      ]
+    },
+    {
+      "type": 4,
+      "span_m": 65,
+      "stands": [
+        "parking 98",
+        "parking 99",
+        "parking 100",
+        "parking 104"
+      ]
+    }
+  ]
+}
