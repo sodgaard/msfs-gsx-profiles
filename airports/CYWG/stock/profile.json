@@ -1,0 +1,20 @@
+{
+  "icao": "CYWG",
+  "airport": "Winnipeg / James Armstrong Richardson International Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "cywg-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 88,
+  "groups": [
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate 6"
+      ]
+    }
+  ]
+}

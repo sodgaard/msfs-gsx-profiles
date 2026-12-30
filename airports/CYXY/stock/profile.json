@@ -1,0 +1,21 @@
+{
+  "icao": "CYXY",
+  "airport": "Whitehorse / Erik Nielsen International Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "cyxy-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 55,
+  "groups": [
+    {
+      "type": 9,
+      "span_m": 36,
+      "stands": [
+        "gate 3",
+        "gate 4"
+      ]
+    }
+  ]
+}

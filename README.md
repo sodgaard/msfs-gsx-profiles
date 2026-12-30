@@ -55,6 +55,16 @@ These profiles change parking classes and wingspan limits. We checked one parked
 | [TBPB](airports/TBPB/stock/) | Grantley Adams International Airport | 8 | Parking 11, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TBPB/stock/v1.0.0/TBPB-stock-MSFS2024-GSX-v1.0.0.zip) |
 | [TFFR](airports/TFFR/stock/) | Maryse Condé International Airport | 3 | Gate 7, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TFFR/stock/v1.0.0/TFFR-stock-MSFS2024-GSX-v1.0.0.zip) |
 
+## Canada and San Andrés · Stock MSFS 2024 · v1.0.0
+
+The stock Airbus A321LR was parked at each sample gate. GSX showed Medium with a 36 m wingspan limit at all six changed positions. The profiles leave stand geometry unchanged. At Winnipeg Gate 6 the aircraft was offset from the painted line.
+
+| ICAO | Stock airport | Changed positions | Parked test | Download |
+|---|---|---:|---|---|
+| [CYWG](airports/CYWG/stock/) | Winnipeg | 1 | Gate 6, A321LR | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/CYWG/stock/v1.0.0/CYWG-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [CYXY](airports/CYXY/stock/) | Whitehorse | 2 | Gate 3, A321LR | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/CYXY/stock/v1.0.0/CYXY-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [SKSP](airports/SKSP/stock/) | San Andrés | 3 | Gate 2, A321LR | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/SKSP/stock/v1.0.0/SKSP-stock-MSFS2024-GSX-v1.0.0.zip) |
+
 ## Installation
 
 Close MSFS and Couatl. Back up any existing profile for the same airport outside the GSX folder. Copy the selected INI to `%APPDATA%\Virtuali\GSX\MSFS` and restart normally. To undo, remove only that file and restore your previous profile.
