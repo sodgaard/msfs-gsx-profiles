@@ -52,6 +52,8 @@ These profiles change parking classes and wingspan limits. We checked one parked
 | [TJSJ](airports/TJSJ/stock/) | Luis Munoz Marin International Airport | 35 | Parking 98, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TJSJ/stock/v1.0.0/TJSJ-stock-MSFS2024-GSX-v1.0.0.zip) |
 | [TNCA](airports/TNCA/stock/) | Queen Beatrix International Airport | 5 | Gate 2, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TNCA/stock/v1.0.0/TNCA-stock-MSFS2024-GSX-v1.0.0.zip) |
 | [TNCB](airports/TNCB/stock/) | Flamingo International Airport | 4 | Parking 5, CJ4 | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TNCB/stock/v1.0.0/TNCB-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [TBPB](airports/TBPB/stock/) | Grantley Adams International Airport | 8 | Parking 11, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TBPB/stock/v1.0.0/TBPB-stock-MSFS2024-GSX-v1.0.0.zip) |
+| [TFFR](airports/TFFR/stock/) | Maryse Condé International Airport | 3 | Gate 7, A330neo | [ZIP](https://github.com/sodgaard/msfs-gsx-profiles/releases/download/TFFR/stock/v1.0.0/TFFR-stock-MSFS2024-GSX-v1.0.0.zip) |
 
 ## Installation
 

@@ -1,0 +1,27 @@
+{
+  "icao": "TBPB",
+  "airport": "Grantley Adams International Airport",
+  "variant": "stock",
+  "simulator": "MSFS 2024",
+  "version": "1.0.0",
+  "file": "tbpb-stock-msfs2024.ini",
+  "category": "GSX Pro Profiles",
+  "status": "tested",
+  "parking_records": 44,
+  "groups": [
+    {
+      "type": 4,
+      "span_m": 65,
+      "stands": [
+        "parking 1",
+        "parking 8",
+        "parking 9",
+        "parking 10",
+        "parking 11",
+        "parking 12",
+        "parking 13",
+        "parking 14"
+      ]
+    }
+  ]
+}
